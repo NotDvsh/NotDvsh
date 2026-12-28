@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="NotDvsh. I build mobile and full-stack apps, and the tools I use to build them. A graph groups my projects into mobile, web, systems and agents.">
+<img src="assets/header.svg" width="100%" alt="NotDvsh. I build mobile and full-stack apps, and the tools I use to build them. A graph groups my projects into mobile, web, systems and agents.">
 
 **[Portfolio](https://github.com/NotDvsh/Portfolio)** · **[LinkedIn](https://www.linkedin.com/in/devashya-solanki)** · Open to software engineering internships and new-grad roles.
 
